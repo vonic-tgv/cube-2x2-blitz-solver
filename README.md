@@ -1,6 +1,6 @@
 # 2x2 Cube Blitz Solver
 
-![make.fun](https://img.shields.io/badge/make.fun-bounty-black) ![Python](https://img.shields.io/badge/Python-3-blue) ![License](https://img.shields.io/badge/license-MIT-green)
+[![make.fun](https://make.fun/badge/u-kiencx-2x2-cube-blitz-fastest-optimal-solver-0964da1b.svg)](https://make.fun/bounty/u-kiencx-2x2-cube-blitz-fastest-optimal-solver-0964da1b)
 
 Entry prepared for [2x2 Cube Blitz: Fastest Optimal Solver](https://make.fun/bounty/u-kiencx-2x2-cube-blitz-fastest-optimal-solver-0964da1b) on make.fun.
 
